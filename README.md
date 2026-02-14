@@ -52,6 +52,7 @@ To prove the model learned actual mechanical physics rather than superficial dat
 2. **Install dependencies:**
    ```bash
    pip install -r requirements.txt
+   
    Set up Generative AI (Ollama):
 
    Install Ollama on your local machine.
@@ -59,6 +60,11 @@ To prove the model learned actual mechanical physics rather than superficial dat
    Pull the Llama 3.2 model:
    
    ollama run llama3.2
+   Environment Variables (API Keys):
 
+   Create a .env file in the root directory.
+
+   Add your SendGrid credentials to enable the email alert system:
+   
    SENDGRID_API_KEY=your_sendgrid_api_key_here
    SENDER_EMAIL=your_verified_sender_email@example.com
