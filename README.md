@@ -1,6 +1,6 @@
 # End-to-End Industrial Fault Diagnosis ⚙️🧠
 
-**End to End Fault Diagnosis Framework Integrating Explainable AI (Grad-CAM) and Generative LLM Reporting.**
+**End to End Fault Diagnosis Framework Integrating Explainable AI (Grad-CAM) and Agentic Workflow.**
 
 
 ## 📌 Project Overview
