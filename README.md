@@ -1,6 +1,6 @@
 # End-to-End Industrial Fault Diagnosis ⚙️🧠
 
-**Autonomous Digital Twin Integrating CNNs, Explainable AI (Grad-CAM), and Agentic LangGraph Workflows.**
+**Real Time Fault Diagnosis detection Integrating CNNs, Explainable AI (Grad-CAM), and Agentic LangGraph Workflows.**
 
 ## 📌 Project Overview
 Rolling element bearings are critical components in modern rotating machinery. Undetected faults can lead to catastrophic equipment failure and expensive downtime. This project introduces an automated, end-to-end predictive maintenance pipeline. It detects subtle fault patterns with high accuracy, mathematically explains its reasoning, and dispatches an autonomous AI Agent to evaluate mechanical physics, log database entries, and alert engineers in real-time.
